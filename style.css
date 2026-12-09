@@ -1,0 +1,581 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url("./kambala-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #32160d;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    text-align: center;
+    padding: 25px 15px;
+    color: #fff;
+    background: rgba(25, 12, 8, 0.75);
+    backdrop-filter: none;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    color: #f3d6a0;
+}
+
+.header p {
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+    color: #f8e8cf;
+}
+
+/* MAIN CONTAINER */
+
+.main-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+/* REGISTRATION FORM */
+
+.form-container {
+    width: 100%;
+    max-width: 950px;
+    margin: auto;
+    padding: 35px;
+    background: #ead8c0;
+    border: 1px solid #c9a982;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+    animation: fadeIn 0.8s ease;
+}
+
+.form-heading {
+    text-align: center;
+    background: #dfc3a1;
+    padding: 25px 15px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.form-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #4b2e1c;
+    margin-bottom: 8px;
+}
+
+.form-heading p {
+    font-size: 13px;
+    color: #684a32;
+}
+
+/* FORM SECTIONS */
+
+.form-section {
+    background: #f3e7d7;
+    border: 1px solid #d6b994;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    transition: 0.3s ease;
+}
+
+.form-section:hover {
+    box-shadow: 0 5px 15px rgba(92, 58, 30, 0.12);
+}
+
+.form-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #65452e;
+    border-bottom: 2px solid #c9a982;
+    padding-bottom: 12px;
+    margin-bottom: 22px;
+}
+
+/* FORM GRID */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* LABELS */
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #513923;
+    margin-bottom: 8px;
+}
+
+/* INPUTS */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #c9a982;
+    border-radius: 8px;
+    background: #fffaf3;
+    color: #3d2a1b;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #a28a72;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #98704b;
+    box-shadow: 0 0 0 3px rgba(152, 112, 75, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+/* ERROR MESSAGE */
+
+.error-message {
+    background: #f8d7da;
+    border: 1px solid #dc777f;
+    color: #842029;
+    padding: 18px 22px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.error-message ul {
+    padding-left: 22px;
+    margin-top: 8px;
+}
+
+.error-message li {
+    margin-bottom: 5px;
+}
+
+/* SUBMIT BUTTON */
+
+.submit-area {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #805333, #56351f);
+    color: #fff;
+    border: none;
+    border-radius: 9px;
+    padding: 15px 45px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(65, 39, 20, 0.25);
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #65412a, #3e2818);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(65, 39, 20, 0.3);
+}
+
+/* RECEIPT */
+
+.receipt-container {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: #fffaf3;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+    animation: fadeIn 0.8s ease;
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    background: #d8ead5;
+    color: #276738;
+    border-radius: 50%;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.receipt-container > h1 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    color: #513923;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.success-message {
+    text-align: center;
+    color: #6d5947;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.application-number {
+    text-align: center;
+    background: #ead8c0;
+    border: 1px dashed #98704b;
+    padding: 16px;
+    border-radius: 9px;
+    color: #513923;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.application-number strong {
+    color: #70451f;
+    margin-left: 5px;
+}
+
+/* RECEIPT SECTIONS */
+
+.receipt-section {
+    background: #f3e7d7;
+    border: 1px solid #d6b994;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 18px;
+}
+
+.receipt-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: #65452e;
+    border-bottom: 2px solid #c9a982;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 20px;
+}
+
+.details p {
+    font-size: 13px;
+    color: #493626;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.details strong {
+    color: #513923;
+}
+
+/* RECEIPT FOOTER */
+
+.receipt-footer {
+    text-align: center;
+    padding: 20px 10px;
+    color: #765a3e;
+    font-size: 13px;
+    line-height: 1.8;
+    border-top: 1px solid #d6b994;
+    margin-top: 20px;
+}
+
+/* RECEIPT BUTTONS */
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.print-btn,
+.back-btn {
+    display: inline-block;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 25px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.print-btn {
+    background: #65452e;
+    color: #fff;
+}
+
+.print-btn:hover {
+    background: #432c1d;
+    transform: translateY(-2px);
+}
+
+.back-btn {
+    background: #dfc3a1;
+    color: #432c1d;
+}
+
+.back-btn:hover {
+    background: #c9a982;
+    transform: translateY(-2px);
+}
+
+/* FOOTER */
+
+.footer {
+    width: 100%;
+    text-align: center;
+    padding: 20px 10px;
+    background: rgba(25, 12, 8, 0.85);
+    color: #f3d6a0;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 50px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .main-container {
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+
+    .form-container,
+    .receipt-container {
+        padding: 22px 16px;
+    }
+
+    .form-heading h1 {
+        font-size: 25px;
+    }
+
+    .form-section {
+        padding: 18px;
+    }
+
+    .form-section h2 {
+        font-size: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .details {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .logo {
+        font-size: 32px;
+    }
+
+    .receipt-container > h1 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .header {
+        padding: 20px 10px;
+    }
+
+    .logo {
+        font-size: 28px;
+        letter-spacing: 3px;
+    }
+
+    .header p {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .form-container,
+    .receipt-container {
+        padding: 16px 12px;
+    }
+
+    .form-heading {
+        padding: 20px 10px;
+    }
+
+    .form-heading h1 {
+        font-size: 22px;
+    }
+
+    .form-section {
+        padding: 15px;
+    }
+
+    .submit-btn {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .print-btn,
+    .back-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* PRINT RECEIPT */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    body {
+        background: white !important;
+        color: #000;
+    }
+
+    .header,
+    .footer {
+        display: none !important;
+    }
+
+    .main-container {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .receipt-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+        box-shadow: none;
+        border: none;
+        background: white;
+    }
+
+    .success-icon,
+    .success-message,
+    .button-group {
+        display: none !important;
+    }
+
+    .receipt-container > h1 {
+        font-size: 22px;
+        color: #000;
+    }
+
+    .application-number {
+        background: white;
+        color: #000;
+    }
+
+    .receipt-section {
+        background: grey;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+    }
+
+    .receipt-section h2,
+    .details p,
+    .details strong {
+        color: #000;
+    }
+
+    .receipt-footer {
+        color: #000;
+    }
+}
